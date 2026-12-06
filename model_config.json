@@ -1,0 +1,10 @@
+{
+  "text_models": [
+    "openai/gpt-oss-120b",
+    "llama-3.3-70b-versatile"
+  ],
+  "speech_models": [
+    "whisper-large-v3",
+    "whisper-large-v3-turbo"
+  ]
+}

@@ -1,0 +1,11 @@
+streamlit>=1.40
+groq
+python-dotenv
+gTTS
+
+
+streamlit>=1.40
+groq
+python-dotenv
+gTTS
+edge-tts

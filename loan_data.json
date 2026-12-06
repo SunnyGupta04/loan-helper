@@ -1,0 +1,42 @@
+{
+  "rbi": {
+    "repo_rate": 5.25,
+    "as_of": "2026-09-25",
+    "source": "https://www.rbi.org.in/"
+  },
+  "banks": [
+    {"name": "SBI", "type": "Public sector", "loan_type": "Home loan", "rate_min": 7.50, "rate_max": 8.80, "max_tenure_years": 30, "last_verified": "2026-10-18", "source": "https://sbi.co.in (confirm on official site)"},
+    {"name": "SBI", "type": "Public sector", "loan_type": "Personal loan", "rate_min": 10.00, "rate_max": 15.00, "max_tenure_years": null, "last_verified": "UNVERIFIED - from summary doc", "source": "SBI loan summary (confirm on sbi.co.in)"},
+    {"name": "SBI", "type": "Public sector", "loan_type": "Car loan", "rate_min": 8.45, "rate_max": 9.85, "max_tenure_years": null, "last_verified": "UNVERIFIED - from summary doc", "source": "SBI loan summary (new car rates)"},
+    {"name": "SBI", "type": "Public sector", "loan_type": "Used car loan", "rate_min": 10.45, "rate_max": 15.60, "max_tenure_years": null, "last_verified": "UNVERIFIED - from summary doc", "source": "SBI loan summary (used car rates)"},
+    {"name": "SBI", "type": "Public sector", "loan_type": "Gold loan", "rate_min": 9.20, "rate_max": 10.25, "max_tenure_years": null, "last_verified": "UNVERIFIED - from summary doc", "source": "SBI loan summary (confirm on sbi.co.in)"},
+    {"name": "SBI", "type": "Public sector", "loan_type": "Loan against property", "rate_min": 9.20, "rate_max": 10.75, "max_tenure_years": 15, "last_verified": "UNVERIFIED - from summary doc", "source": "SBI loan summary (P-LAP scheme)"},
+    {"name": "SBI", "type": "Public sector", "loan_type": "Education loan", "rate_min": 9.15, "rate_max": 9.65, "max_tenure_years": null, "last_verified": "UNVERIFIED - from summary doc", "source": "SBI loan summary (confirm on sbi.co.in)"},
+
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Home loan", "rate_min": 8.10, "rate_max": 13.55, "max_tenure_years": 30, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (confirm on hdfcbank.com)"},
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Personal loan", "rate_min": 10.25, "rate_max": 24.00, "max_tenure_years": 5, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (confirm on hdfcbank.com)"},
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Car loan", "rate_min": 8.25, "rate_max": 8.40, "max_tenure_years": 7, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (new car, starting rates)"},
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Used car loan", "rate_min": 9.75, "rate_max": null, "max_tenure_years": 7, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (used car, starting rate)"},
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Gold loan", "rate_min": 9.10, "rate_max": 24.00, "max_tenure_years": 3.5, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (confirm on hdfcbank.com)"},
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Loan against property", "rate_min": 8.55, "rate_max": 13.00, "max_tenure_years": 15, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (confirm on hdfcbank.com)"},
+    {"name": "HDFC", "type": "Private sector", "loan_type": "Education loan", "rate_min": 9.00, "rate_max": 10.50, "max_tenure_years": 15, "last_verified": "UNVERIFIED - from summary doc", "source": "HDFC loan summary (confirm on hdfcbank.com)"},
+
+    {"name": "PNB", "type": "Public sector", "loan_type": "Home loan", "rate_min": 7.45, "rate_max": null, "max_tenure_years": 30, "last_verified": "UNVERIFIED - from summary doc", "source": "PNB loan summary (festive campaign starting rate)"},
+    {"name": "PNB", "type": "Public sector", "loan_type": "Personal loan", "rate_min": 10.50, "rate_max": null, "max_tenure_years": 5, "last_verified": "UNVERIFIED - from summary doc", "source": "PNB loan summary (starting rate)"},
+    {"name": "PNB", "type": "Public sector", "loan_type": "Car loan", "rate_min": 7.80, "rate_max": null, "max_tenure_years": 7, "last_verified": "UNVERIFIED - from summary doc", "source": "PNB loan summary (new car, starting rate)"},
+    {"name": "PNB", "type": "Public sector", "loan_type": "Used car loan", "rate_min": 9.65, "rate_max": null, "max_tenure_years": 5, "last_verified": "UNVERIFIED - from summary doc", "source": "PNB loan summary (used car, starting rate)"},
+    {"name": "PNB", "type": "Public sector", "loan_type": "Gold loan", "rate_min": null, "rate_max": null, "max_tenure_years": null, "last_verified": "UNVERIFIED - RLLR + 0.90% to 0.95%", "source": "PNB loan summary (rate depends on RLLR)"},
+    {"name": "PNB", "type": "Public sector", "loan_type": "Loan against property", "rate_min": 9.20, "rate_max": null, "max_tenure_years": 15, "last_verified": "UNVERIFIED - from summary doc", "source": "PNB loan summary (starting rate)"},
+    {"name": "PNB", "type": "Public sector", "loan_type": "Education loan", "rate_min": 7.10, "rate_max": 8.35, "max_tenure_years": 15, "last_verified": "UNVERIFIED - from summary doc", "source": "PNB loan summary (PM Vidyalaxmi to PNB Saraswati/Udaan)"},
+
+    {"name": "Axis", "type": "Private sector", "loan_type": "Home loan", "rate_min": 8.00, "rate_max": 9.10, "max_tenure_years": 30, "last_verified": "UNVERIFIED - from summary doc", "source": "Axis loan summary (confirm on axisbank.com)"},
+    {"name": "Axis", "type": "Private sector", "loan_type": "Personal loan", "rate_min": 8.75, "rate_max": 22.00, "max_tenure_years": 7, "last_verified": "UNVERIFIED - from summary doc", "source": "Axis loan summary (confirm on axisbank.com)"},
+    {"name": "Axis", "type": "Private sector", "loan_type": "Car loan", "rate_min": 8.85, "rate_max": 11.70, "max_tenure_years": 7, "last_verified": "UNVERIFIED - from summary doc", "source": "Axis loan summary (new car, fixed)"},
+    {"name": "Axis", "type": "Private sector", "loan_type": "Used car loan", "rate_min": 12.95, "rate_max": 14.55, "max_tenure_years": 5, "last_verified": "UNVERIFIED - from summary doc", "source": "Axis loan summary (used car, fixed)"},
+    {"name": "Axis", "type": "Private sector", "loan_type": "Gold loan", "rate_min": 8.00, "rate_max": 26.00, "max_tenure_years": 3, "last_verified": "UNVERIFIED - from summary doc", "source": "Axis loan summary (broad range, typical about 17%)"},
+    {"name": "Axis", "type": "Private sector", "loan_type": "Loan against property", "rate_min": 9.15, "rate_max": 10.65, "max_tenure_years": 20, "last_verified": "UNVERIFIED - from summary doc", "source": "Axis loan summary (term loan and overdraft)"},
+    {"name": "Axis", "type": "Private sector", "loan_type": "Education loan", "rate_min": null, "rate_max": null, "max_tenure_years": 15, "last_verified": "UNVERIFIED - Repo + 3.5%", "source": "Axis loan summary (floating, linked to repo)"},
+
+    {"name": "SAMPLE Bank 1", "type": "DUMMY", "loan_type": "Home loan", "rate_min": 8.40, "rate_max": 9.60, "max_tenure_years": 30, "last_verified": "SAMPLE - not real", "source": "Demo data for team testing"}
+  ]
+}
